@@ -12,7 +12,7 @@
 <!--<h3 align="left">I am an upcoming MSc. AI & Robotics candidate at UT-Nurnberg, Germany</h3>-->
 
 <p>
-I am an MSc. AI & Robotics student at the University of Technology Nuremberg.
+I am an MSc. AI & Robotics student at the University of Technology Nuremberg actively looking for Full-time roles in Germany.
 
 I have experience with Full-stack web dev, back-end dev and UI/UX design
 
